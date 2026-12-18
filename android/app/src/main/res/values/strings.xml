@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PunoFest</string>
+    <string name="title_activity_main">PunoFest</string>
+    <string name="package_name">pe.punofest.app</string>
+    <string name="custom_url_scheme">pe.punofest.app</string>
+</resources>
